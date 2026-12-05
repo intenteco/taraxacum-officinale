@@ -1,0 +1,13 @@
+{
+  "schema": "synth.project/v1",
+  "name": "taraxacum-officinale",
+  "brief": "Taraxacum officinale Weber ex F.H.Wigg. (Dandelion) - SE Australian groundcover (flower, naturalised) ontology, parametric multi-part CAD and Hypermedia (.hmc) production repository (WEB-WP-16G).",
+  "sources": [
+    "manifest.q42.yaml",
+    "ontology",
+    "source",
+    "dossier"
+  ],
+  "working": "previews",
+  "delivered": "dist"
+}

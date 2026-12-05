@@ -1,0 +1,47 @@
+{
+  "schema": "synth.semantic-bookmarks/v1",
+  "items": [
+    {
+      "id": "apc-taraxacum-officinale",
+      "url": "https://id.biodiversity.org.au/taxon/apni/51748197",
+      "kind": "page",
+      "title": "APC/APNI taxon concept - Taraxacum"
+    },
+    {
+      "id": "gbif-taraxacum-officinale",
+      "url": "https://www.gbif.org/species/5394163",
+      "kind": "page",
+      "title": "GBIF - Taraxacum officinale Weber ex F.H.Wigg."
+    },
+    {
+      "id": "ala-taraxacum-officinale",
+      "url": "https://bie.ala.org.au/search?q=Taraxacum+officinale",
+      "kind": "page",
+      "title": "ALA species page search - Taraxacum officinale"
+    },
+    {
+      "id": "vicflora-taraxacum-officinale",
+      "url": "https://vicflora.rbg.vic.gov.au/flora/search?q=Taraxacum+officinale",
+      "kind": "page",
+      "title": "VicFlora - Taraxacum officinale"
+    },
+    {
+      "id": "plantnet-taraxacum-officinale",
+      "url": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Taraxacum+officinale",
+      "kind": "page",
+      "title": "PlantNET (NSW Flora) - Taraxacum officinale"
+    },
+    {
+      "id": "austraits-taraxacum-officinale",
+      "url": "https://austraits.org/",
+      "kind": "page",
+      "title": "AusTraits plant trait database (height, leaf, seed traits)"
+    },
+    {
+      "id": "ala-occurrences-taraxacum-officinale",
+      "url": "https://api.ala.org.au/occurrences/occurrences/search?q=taxon_name:%22Taraxacum%20officinale%22&pageSize=0&facets=stateProvince",
+      "kind": "rest",
+      "title": "ALA occurrence facets by state"
+    }
+  ]
+}
